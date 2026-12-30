@@ -1,0 +1,5 @@
+// Configuração base de assinatura.
+// Para definir seu Apple Development Team localmente sem expor no Git,
+// crie o arquivo Signing.local.xcconfig (ignorado pelo .gitignore) com:
+//   DEVELOPMENT_TEAM = SEU_TEAM_ID
+#include? "Signing.local.xcconfig"
